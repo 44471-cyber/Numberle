@@ -1,7 +1,18 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
     font-family: Monospace;
     color: white;
-    font-size: 1.5rem;
+    font-size: 1.75rem;
     text-align: center;
     background-color: #3050aa;
 }
@@ -12,7 +23,7 @@ body {
     background-attachment: fixed;
     background-size: cover;
     background-position: center;
-    opacity: 0.6;
+    opacity: 0.65;
     z-index: -1;
 }
 h1 {
@@ -22,23 +33,25 @@ h1 {
 }
 #subtitle {
     font-weight: bold;
-    margin-top: -25px;
-    margin-bottom: -5px;
 }
 #board {
     display: table;
     margin: 20px auto;
 }
 .row {
-    display: table-row;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin: 2.5px;
+    gap: 2.5px;
 }
 .cell {
     width: 60px;
     height: 60px;
-    font-family: 'Commodore 64', Sans-Serif;
+    font-family: "Commodore 64", sans-serif;
     border: 2px solid white;
+    padding-top: 17.5px;
+    padding-right: 1px;
     font-size: 2rem;
-    display: table-cell;
     text-align: center;
     vertical-align: middle;
 }
@@ -63,17 +76,17 @@ h1 {
 }
 input {
     font-size: 1.5rem;
-    outline: none;
     font-family: Monospace, sans-serif;
     font-weight: bold;
-    padding: 5px;
+    padding: 10px 10px;
     width: 280px;
-    height: 29px;
+    height: 43px;
     text-align: left;
     border: 2px solid black;
     cursor: text;
     vertical-align: middle;
     margin: 0;
+    outline: none;
 }
 input::placeholder {
     color: #3050aa;
@@ -123,7 +136,6 @@ button:hover {
     gap: 14px;
 }
 #darkBtn {
-    margin: auto;
     margin-top: 6px;
     background-color: black;
     border-color: gray;
@@ -133,7 +145,6 @@ button:hover {
     background-color: #242424;
 }
 #lightBtn {
-    margin: auto;
     margin-top: 6px;
     background-color: white;
     border-color: gray;
@@ -143,7 +154,6 @@ button:hover {
     background-color: lightgray;
 }
 #themeBtn {
-    margin: auto;
     margin-top: 6px;
     background-image: linear-gradient(to right, #FF512F 0%, #F09819 51%, #FF512F 100%);
     background-size: 200% auto;
@@ -154,16 +164,9 @@ button:hover {
     background-position: right center;
     text-decoration: none;
 }
-#itchBtn {
-    margin: auto;
-    margin-top: 6px;
-}
 .lang-overlay, .theme-overlay {
     position: fixed;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
     background-color: rgba(0, 0, 0, 0.70);
     z-index: 1000;
     display: flex;
