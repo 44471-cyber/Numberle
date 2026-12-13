@@ -36,6 +36,7 @@ function applyTheme(theme) {
     
     document.documentElement.style.setProperty("--present-color", th.present);
     document.documentElement.style.setProperty("--present-text-color", th.presentText);
+    
     document.querySelectorAll(".correct").forEach(el => {
         el.style.backgroundColor = th.correct;
         document.documentElement.style.setProperty("--correct-color", th.correct);
