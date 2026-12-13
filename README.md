@@ -1,8 +1,8 @@
 # Numberle
-Wordle, but with numbers!
+Wordle, but instead of guessing words, you guess numbers!
 
-Visit it here: https://44471-cyber.github.io/Numberle/
+Play here: https://44471-cyber.github.io/Numberle/
 
 itch.io: https://jaylus64.itch.io/numberle/
 
-[ P ] [ L ] [ A ] [ Y ] [ ! ]
+[ P ][ L ][ A ][ Y ][ ! ]
