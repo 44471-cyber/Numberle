@@ -298,3 +298,5 @@ function selectLang(code) {
 }
 
 document.getElementById("langBtn").addEventListener("click", openLangMenu);
+
+applyLang("en");
