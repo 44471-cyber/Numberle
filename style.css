@@ -92,7 +92,7 @@ input::placeholder {
 }
 button {
     background-color: #00e645;
-    border-color: #008320;
+    border: 2px solid #008320;
     padding: 8px 15px;
     font-size: 1.25rem;
     font-family: Monospace;
@@ -104,31 +104,31 @@ button {
 }
 button:hover {
     background-color: #00a43f;
-    border-color: #006619;
+    border: 2px solid #006619;
 }
 #restartBtn {
     background-color: gold;
-    border-color: #9c8300;
+    border: 2px solid #9c8300;
 }
 #restartBtn:hover {
     background-color: #9e8500;
-    border-color: #615100;
+    border: 2px solid #615100;
 }
 #langBtn {
     display: block;
     margin: auto;
     margin-top: 6px;
     background-color: #1a6fd4;
-    border-color: #0d4a9e;
+    border: 2px solid #0d4a9e;
     color: white;
 }
 #langBtn:hover {
     background-color: #1556aa;
-    border-color: #051c3a;
+    border: 2px solid #051c3a;
 }
 #langBtn:active {
     background-color: #3869a8;
-    border-color: #28599e;
+    border: 2px solid #28599e;
 }
 #separate {
     display: inline-flex;
@@ -137,7 +137,7 @@ button:hover {
 #darkBtn {
     margin-top: 6px;
     background-color: black;
-    border-color: gray;
+    border: 2px solid gray;
     color: white;
 }
 #darkBtn:hover {
@@ -146,7 +146,7 @@ button:hover {
 #lightBtn {
     margin-top: 6px;
     background-color: white;
-    border-color: gray;
+    border: 2px solid gray;
     color: black;
 }
 #lightBtn:hover {
@@ -156,7 +156,7 @@ button:hover {
     margin-top: 6px;
     background-image: linear-gradient(to right, #FF512F 0%, #F09819 51%, #FF512F 100%);
     background-size: 200% auto;
-    border-color: crimson;
+    border: 2px solid crimson;
     transition: 100ms;
 }
 #themeBtn:hover {
@@ -206,16 +206,16 @@ button:hover {
 }
 .lang-item:hover, .theme-item:hover {
     background-color: #1a6fd4;
-    border-color: #00e645;
+    border: 2px solid #00e645;
 }
 .lang-item.active, .theme-item.active {
     background-color: #538d4e;
-    border-color: #00e645;
+    border: 2px solid #00e645;
 }
 .lang-close-btn, .theme-close-btn {
     width: 100%;
     background-color: #3a3a3c;
-    border-color: #888;
+    border: 2px solid #888;
     color: white;
     padding: 8px;
     font-family: Monospace;
@@ -225,7 +225,7 @@ button:hover {
 }
 .lang-close-btn:hover, .theme-close-btn:hover {
     background-color: #555;
-    border-color: white;
+    border: 2px solid white;
 }
 #message {
     margin-top: 10px;
