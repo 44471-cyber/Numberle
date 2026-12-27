@@ -78,6 +78,7 @@ function submitGuess() {
             guessArr[i]  = null;
         }
     }
+    
     for (let i = 0; i < 5; i++) {
         if (guessArr[i] !== null) {
             let index = answerArr.indexOf(guessArr[i]);
@@ -94,6 +95,7 @@ function submitGuess() {
             }
         }
     }
+    
     if (guess === answer) {
         gameState = "win";
         messageEl.textContent = t.win;
@@ -113,6 +115,7 @@ function submitGuess() {
         document.getElementById("guessBtn").style.display   = "none";
     }
 }
+
 function restartGame() {
     answer     = generateNumber();
     currentRow = 0;
