@@ -263,11 +263,10 @@ function applyLang(code) {
     applyBackground();
     const messageEl = document.getElementById("message");
 
-    if (gameState === "win") {
+    if (gameState === "win")
         messageEl.textContent = t.win;
-    } else if (gameState === "gameover") {
+    else if (gameState === "gameover")
         messageEl.textContent = t.gameover + answer;
-    }
     
     buildLangMenuItems();
 }
