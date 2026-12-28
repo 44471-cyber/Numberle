@@ -23,9 +23,8 @@ function applyBackground() {
 function generateNumber() {
     let num = "";
 
-    for (let i = 0; i < 5; i++) {
+    for (let i = 0; i < 5; i++)
         num += Math.floor(Math.random() * 10);
-    }
     
     return num;
 }
