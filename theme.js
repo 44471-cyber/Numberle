@@ -61,9 +61,7 @@ function openThemeMenu() {
     document.getElementById("themeOverlay").style.display = "flex";
 }
 
-function closeThemeMenu() {
-    document.getElementById("themeOverlay").style.display = "none";
-}
+function closeThemeMenu() { document.getElementById("themeOverlay").style.display = "none"; }
 
 function selectTheme(theme) {
     applyTheme(theme);
