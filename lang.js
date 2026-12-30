@@ -287,9 +287,7 @@ function openLangMenu() {
     document.getElementById("langOverlay").style.display = "flex";
 }
 
-function closeLangMenu() {
-    document.getElementById("langOverlay").style.display = "none";
-}
+function closeLangMenu() { document.getElementById("langOverlay").style.display = "none"; }
 
 function selectLang(code) {
     applyLang(code);
